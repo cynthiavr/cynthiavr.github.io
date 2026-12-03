@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cynthia Valdivieso · Desarrolladora &amp; SysAdmin</title>
+  <meta name="description"
+    content="Portafolio de Cynthia Valdivieso, ingeniera en Electrónica y Telecomunicaciones enfocada en desarrollo de soluciones Power Platform y administración de sistemas.">
+  <meta name="theme-color" content="#2E3440">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+
+</head>
+
+<body>
+
+  <canvas id="glowCanvas" aria-hidden="true"></canvas>
+
+  <main>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/avatar-cynthia.jpg" alt="Cynthia Valdivieso" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Cynthia Valdivieso">Cynthia Valdivieso</h1>
+
+          <p class="title">Desarrolladora &amp; SysAdmin</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Ver contactos</span>
+
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M112 184l144 144 144-144" class="ionicon-fill-none"/></svg>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><rect x="48" y="96" width="416" height="320" rx="40" ry="40" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path stroke-linecap="round" stroke-linejoin="round" d="M112 160l144 112 144-112" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Correo</p>
+
+              <a href="mailto:cynthiaval18.97@gmail.com" class="contact-link">cynthiaval18.97<wbr>@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><rect x="128" y="16" width="256" height="480" rx="48" ry="48" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path d="M176 16h24a8 8 0 018 8h0a16 16 0 0016 16h64a16 16 0 0016-16h0a8 8 0 018-8h24" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Teléfono / WhatsApp</p>
+
+              <a href="tel:+593998946990" class="contact-link">+593 99 894 6990</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M256 48c-79.5 0-144 61.39-144 137 0 87 96 224.87 131.25 272.49a15.77 15.77 0 0025.5 0C304 409.89 400 272.07 400 185c0-75.61-64.5-137-144-137z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="192" r="48" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Ubicación</p>
+
+              <address>Loja, Ecuador</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://wa.me/593998946990" target="_blank" rel="noopener" class="social-link"
+              aria-label="Escribir por WhatsApp">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M414.73 97.1A222.14 222.14 0 00256.94 32C134 32 33.92 131.58 33.87 254a220.61 220.61 0 0029.78 111L32 480l118.25-30.87a223.63 223.63 0 00106.6 27h.09c122.93 0 223-99.59 223.06-222A220.18 220.18 0 00414.73 97.1zM256.94 438.66h-.08a185.75 185.75 0 01-94.36-25.72l-6.77-4-70.17 18.32 18.73-68.09-4.41-7A183.46 183.46 0 0171.53 254c0-101.73 83.21-184.5 185.48-184.5a185 185 0 01185.33 184.64c-.04 101.74-83.21 184.52-185.4 184.52zm101.69-138.19c-5.57-2.78-33-16.2-38.08-18.05s-8.83-2.78-12.54 2.78-14.4 18-17.65 21.75-6.5 4.16-12.07 1.38-23.54-8.63-44.83-27.53c-16.57-14.71-27.75-32.87-31-38.42s-.35-8.56 2.44-11.32c2.51-2.49 5.57-6.48 8.36-9.72s3.72-5.56 5.57-9.26.93-6.94-.46-9.71-12.54-30.08-17.18-41.19c-4.53-10.82-9.12-9.35-12.54-9.52-3.25-.16-7-.2-10.69-.2a20.53 20.53 0 00-14.86 6.94c-5.11 5.56-19.51 19-19.51 46.28s20 53.68 22.76 57.38 39.3 59.73 95.21 83.76a323.11 323.11 0 0031.78 11.68c13.35 4.22 25.5 3.63 35.1 2.2 10.71-1.59 33-13.42 37.63-26.38s4.64-24.06 3.25-26.37-5.11-3.71-10.69-6.48z" fill-rule="evenodd"/></svg>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="mailto:cynthiaval18.97@gmail.com" class="social-link" aria-label="Enviar correo">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><rect x="48" y="96" width="416" height="320" rx="40" ry="40" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path stroke-linecap="round" stroke-linejoin="round" d="M112 160l144 112 144-112" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="tel:+593998946990" class="social-link" aria-label="Llamar por teléfono">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M451 374c-15.88-16-54.34-39.35-73-48.76-24.3-12.24-26.3-13.24-45.4.95-12.74 9.47-21.21 17.93-36.12 14.75s-47.31-21.11-75.68-49.39-47.34-61.62-50.53-76.48 5.41-23.23 14.79-36c13.22-18 12.22-21 .92-45.3-8.81-18.9-32.84-57-48.9-72.8C119.9 44 119.9 47 108.83 51.6A160.15 160.15 0 0083 65.37C67 76 58.12 84.83 51.91 98.1s-9 44.38 23.07 102.64 54.57 88.05 101.14 134.49S258.5 406.64 310.85 436c64.76 36.27 89.6 29.2 102.91 23s22.18-15 32.83-31a159.09 159.09 0 0013.8-25.8C465 391.17 468 391.17 451 374z" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+    <div class="main-content">
+
+      <!-- NAVBAR -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link data-target="about">Sobre mí</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-target="resume">Currículum</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-target="portfolio">Portafolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-target="contact">Contacto</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+      <!-- ABOUT -->
+
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">Sobre mí</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Soy Cynthia Valdivieso, ingeniera en Electrónica y Telecomunicaciones. Me considero una persona
+            organizada y responsable, con facilidad para trabajar en equipo y adaptarme a distintos tipos de
+            proyectos. Disfruto aprender, ordenar mi trabajo y comunicarme con claridad para que el equipo avance
+            en la misma dirección.
+          </p>
+
+          <p>
+            Trabajo en el desarrollo de soluciones empresariales con Microsoft Power Platform y en la administración
+            de sistemas Linux y servicios en la nube. Construyo aplicaciones y flujos conectados a Dataverse y otras
+            fuentes de datos, automatizo tareas con Python y SQL, e integro APIs para que la información fluya entre
+            sistemas. Busco aportar, cumplir objetivos y seguir creciendo en entornos dinámicos.
+          </p>
+        </section>
+
+
+        <!-- what I do -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">¿Qué hago?</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M434.8 137.65l-149.36-68.1c-16.19-7.4-42.69-7.4-58.88 0L77.3 137.65c-17.6 8-17.6 21.09 0 29.09l148 67.5c16.89 7.7 44.69 7.7 61.58 0l148-67.5c17.52-8 17.52-21.1-.08-29.09zM160 308.52l-82.7 37.11c-17.6 8-17.6 21.1 0 29.1l148 67.5c16.89 7.69 44.69 7.69 61.58 0l148-67.5c17.6-8 17.6-21.1 0-29.1l-79.94-38.47" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path d="M160 204.48l-82.8 37.16c-17.6 8-17.6 21.1 0 29.1l148 67.49c16.89 7.7 44.69 7.7 61.58 0l148-67.49c17.7-8 17.7-21.1.1-29.1L352 204.48" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Power Platform</h4>
+
+                <p class="service-item-text">
+                  Aplicaciones y automatizaciones con Power Apps, Power Automate, Dataverse y SharePoint para
+                  digitalizar procesos y reducir tareas manuales.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><ellipse cx="256" cy="128" rx="192" ry="80" stroke-linecap="round" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/><path d="M448 214c0 44.18-86 80-192 80S64 258.18 64 214M448 300c0 44.18-86 80-192 80S64 344.18 64 300" stroke-linecap="round" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/><path d="M64 127.24v257.52C64 428.52 150 464 256 464s192-35.48 192-79.24V127.24" stroke-linecap="round" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Administración de sistemas</h4>
+
+                <p class="service-item-text">
+                  Servidores Linux (Ubuntu, Debian, AlmaLinux y RHEL), gestión de usuarios y servicios, LVM,
+                  cortafuegos y despliegues en AWS y Azure.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M32 32v432a16 16 0 0016 16h432" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><rect x="96" y="224" width="80" height="192" rx="20" ry="20" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><rect x="240" y="176" width="80" height="240" rx="20" ry="20" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><rect x="383.64" y="112" width="80" height="304" rx="20" ry="20" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Datos y reportes</h4>
+
+                <p class="service-item-text">
+                  Consultas SQL, limpieza y análisis de datos con Python y Pandas, y tableros en Power BI para
+                  apoyar la toma de decisiones.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M332.41 310.59a115 115 0 00-152.8 0M393.46 249.54a201.26 201.26 0 00-274.92 0M447.72 182.11a288 288 0 00-383.44 0" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path d="M256 416a32 32 0 1132-32 32 32 0 01-32 32z"/></svg>
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Redes y telecomunicaciones</h4>
+
+                <p class="service-item-text">
+                  Diagnóstico de conectividad y análisis de tráfico con Packet Tracer, Wireshark y GNS3, además de
+                  configuración de cortafuegos.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!-- tools -->
+
+        <section class="tools">
+
+          <h3 class="h3 tools-title">Herramientas</h3>
+
+          <ul class="tools-list">
+            <li class="tool-chip"><img src="./assets/images/logos/python.svg" alt="" aria-hidden="true" class="tool-logo">Python</li>
+            <li class="tool-chip"><img src="./assets/images/logos/c-plusplus.svg" alt="" aria-hidden="true" class="tool-logo">C++</li>
+            <li class="tool-chip"><img src="./assets/images/logos/microsoft-power-apps.svg" alt="" aria-hidden="true" class="tool-logo">Power Apps</li>
+            <li class="tool-chip"><img src="./assets/images/logos/microsoft-power-automate.svg" alt="" aria-hidden="true" class="tool-logo">Power Automate</li>
+            <li class="tool-chip"><img src="./assets/images/logos/microsoft-power-bi.svg" alt="" aria-hidden="true" class="tool-logo">Power BI</li>
+            <li class="tool-chip"><img src="./assets/images/logos/dataverse.svg" alt="" aria-hidden="true" class="tool-logo">Dataverse</li>
+            <li class="tool-chip"><img src="./assets/images/logos/microsoft-sharepoint.svg" alt="" aria-hidden="true" class="tool-logo">SharePoint</li>
+            <li class="tool-chip"><img src="./assets/images/logos/sql.png" alt="" aria-hidden="true" class="tool-logo">SQL</li>
+            <li class="tool-chip"><img src="./assets/images/logos/postgresql.svg" alt="" aria-hidden="true" class="tool-logo">PostgreSQL</li>
+            <li class="tool-chip"><img src="./assets/images/logos/oracle.svg" alt="" aria-hidden="true" class="tool-logo">Oracle</li>
+            <li class="tool-chip"><img src="./assets/images/logos/mongodb.svg" alt="" aria-hidden="true" class="tool-logo">MongoDB</li>
+            <li class="tool-chip"><img src="./assets/images/logos/firebase.png" alt="" aria-hidden="true" class="tool-logo">Firebase</li>
+            <li class="tool-chip"><img src="./assets/images/logos/pandas.png" alt="" aria-hidden="true" class="tool-logo tool-logo-pandas">Pandas</li>
+            <li class="tool-chip"><img src="./assets/images/logos/linux-tux.svg" alt="" aria-hidden="true" class="tool-logo">Linux</li>
+            <li class="tool-chip"><img src="./assets/images/logos/aws.svg" alt="" aria-hidden="true" class="tool-logo">AWS</li>
+            <li class="tool-chip"><img src="./assets/images/logos/microsoft-azure.svg" alt="" aria-hidden="true" class="tool-logo">Azure</li>
+            <li class="tool-chip"><img src="./assets/images/logos/wireshark.svg" alt="" aria-hidden="true" class="tool-logo">Wireshark</li>
+            <li class="tool-chip"><img src="./assets/images/logos/gns3.svg" alt="" aria-hidden="true" class="tool-logo">GNS3</li>
+            <li class="tool-chip"><img src="./assets/images/logos/git-icon.svg" alt="" aria-hidden="true" class="tool-logo">Git</li>
+          </ul>
+
+          <h3 class="h3 tools-title">Idiomas</h3>
+
+          <ul class="tools-list">
+            <li class="tool-chip">Español · Nativo</li>
+            <li class="tool-chip">Inglés · B2</li>
+            <li class="tool-chip">Ruso · Básico</li>
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+      <!-- RESUME -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Currículum</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M256 160c16-63.16 76.43-95.41 208-96a15.94 15.94 0 0116 16v288a16 16 0 01-16 16c-128 0-177.45 25.81-208 64-30.37-38-80-64-208-64-9.88 0-16-8.05-16-17.93V80a15.94 15.94 0 0116-16c131.57.59 192 32.84 208 96zM256 160v288" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </div>
+
+            <h3 class="h3">Formación</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Ingeniería en Electrónica y Telecomunicaciones</h4>
+
+              <span>2017 — 2023</span>
+
+              <p class="timeline-text">
+                Universidad Técnica Particular de Loja (UTPL). Formación en electrónica, telecomunicaciones, redes,
+                programación y análisis de sistemas.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M256 160c16-63.16 76.43-95.41 208-96a15.94 15.94 0 0116 16v288a16 16 0 01-16 16c-128 0-177.45 25.81-208 64-30.37-38-80-64-208-64-9.88 0-16-8.05-16-17.93V80a15.94 15.94 0 0116-16c131.57.59 192 32.84 208 96zM256 160v288" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+            </div>
+
+            <h3 class="h3">Experiencia</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Desarrolladora Junior de Soluciones Power Platform</h4>
+
+              <span>2024 — 2026 · Softgic LATAM</span>
+
+              <p class="timeline-text">
+                Construcción de aplicaciones y flujos conectados a Dataverse y otras fuentes de datos, modelado de
+                tablas y relaciones, consultas SQL para reportes y módulos, scripts en Python para procesar y limpiar
+                datos, integración de APIs REST con flujos ETL básicos y uso de modelos de IA para optimizar consultas,
+                depurar código y documentar soluciones.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Atención al cliente y Soporte Técnico</h4>
+
+              <span>2022 — 2024 · Compucyt</span>
+
+              <p class="timeline-text">
+                Soporte y licenciamiento de equipos, versionamiento de software y hardware, y atención a clientes de
+                forma presencial y remota.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Habilidades</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Power Platform</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Python</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">SQL y bases de datos</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Linux y servidores</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Redes y telecomunicaciones</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Power BI</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+      <!-- PORTFOLIO -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portafolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>Todos</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Power Platform</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>SharePoint</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Todos</div>
+
+              <div class="select-icon">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M112 184l144 144 144-144" class="ionicon-fill-none"/></svg>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>Todos</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Power Platform</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>SharePoint</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="power platform">
+              <a href="./assets/images/projects/project-sgtc.webp" target="_blank" rel="noopener">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M255.66 112c-77.94 0-157.89 45.11-220.83 135.33a16 16 0 00-.27 17.77C82.92 340.8 161.8 400 255.66 400c92.84 0 173.34-59.38 221.79-135.25a16.14 16.14 0 000-17.47C428.89 172.28 347.8 112 255.66 112z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="256" r="80" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+                  </div>
+
+                  <img src="./assets/images/projects/project-sgtc.webp"
+                    alt="Tablero de tareas de la aplicación SGTC de Ecopetrol">
+                </figure>
+
+                <h3 class="project-title">SGTC · Gestión de emisiones</h3>
+
+                <p class="project-category">Power Platform</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="power platform">
+              <a href="./assets/images/projects/project-asesuisa.webp" target="_blank" rel="noopener">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M255.66 112c-77.94 0-157.89 45.11-220.83 135.33a16 16 0 00-.27 17.77C82.92 340.8 161.8 400 255.66 400c92.84 0 173.34-59.38 221.79-135.25a16.14 16.14 0 000-17.47C428.89 172.28 347.8 112 255.66 112z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="256" r="80" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+                  </div>
+
+                  <img src="./assets/images/projects/project-asesuisa.webp"
+                    alt="Panel principal del portal de autogestión de Asesuisa">
+                </figure>
+
+                <h3 class="project-title">Portal de autogestión de facturación</h3>
+
+                <p class="project-category">Power Platform</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="sharepoint">
+              <a href="./assets/images/projects/project-ntt-data.webp" target="_blank" rel="noopener">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M255.66 112c-77.94 0-157.89 45.11-220.83 135.33a16 16 0 00-.27 17.77C82.92 340.8 161.8 400 255.66 400c92.84 0 173.34-59.38 221.79-135.25a16.14 16.14 0 000-17.47C428.89 172.28 347.8 112 255.66 112z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="256" r="80" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+                  </div>
+
+                  <img src="./assets/images/projects/project-ntt-data.webp"
+                    alt="Flujo de aprobación legal en SharePoint para NTT Data">
+                </figure>
+
+                <h3 class="project-title">Gestión documental y legal</h3>
+
+                <p class="project-category">SharePoint</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="web">
+              <a href="./assets/images/projects/project-landing.webp" target="_blank" rel="noopener">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M255.66 112c-77.94 0-157.89 45.11-220.83 135.33a16 16 0 00-.27 17.77C82.92 340.8 161.8 400 255.66 400c92.84 0 173.34-59.38 221.79-135.25a16.14 16.14 0 000-17.47C428.89 172.28 347.8 112 255.66 112z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="256" r="80" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+                  </div>
+
+                  <img src="./assets/images/projects/project-landing.webp"
+                    alt="Landing de transformación digital de Ecopetrol">
+                </figure>
+
+                <h3 class="project-title">Landing de transformación digital</h3>
+
+                <p class="project-category">Web</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+      <!-- CONTACT -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contacto</h2>
+        </header>
+
+        <section class="contact-cards">
+
+          <h3 class="h3 form-title">Hablemos</h3>
+
+          <p class="contact-intro">
+            Estoy abierta a oportunidades de desarrollo, administración de sistemas y automatización de procesos.
+            Escríbeme y te respondo lo antes posible.
+          </p>
+
+          <ul class="contact-cards-list">
+
+            <li>
+              <a class="contact-card" href="https://wa.me/593998946990" target="_blank" rel="noopener">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M414.73 97.1A222.14 222.14 0 00256.94 32C134 32 33.92 131.58 33.87 254a220.61 220.61 0 0029.78 111L32 480l118.25-30.87a223.63 223.63 0 00106.6 27h.09c122.93 0 223-99.59 223.06-222A220.18 220.18 0 00414.73 97.1zM256.94 438.66h-.08a185.75 185.75 0 01-94.36-25.72l-6.77-4-70.17 18.32 18.73-68.09-4.41-7A183.46 183.46 0 0171.53 254c0-101.73 83.21-184.5 185.48-184.5a185 185 0 01185.33 184.64c-.04 101.74-83.21 184.52-185.4 184.52zm101.69-138.19c-5.57-2.78-33-16.2-38.08-18.05s-8.83-2.78-12.54 2.78-14.4 18-17.65 21.75-6.5 4.16-12.07 1.38-23.54-8.63-44.83-27.53c-16.57-14.71-27.75-32.87-31-38.42s-.35-8.56 2.44-11.32c2.51-2.49 5.57-6.48 8.36-9.72s3.72-5.56 5.57-9.26.93-6.94-.46-9.71-12.54-30.08-17.18-41.19c-4.53-10.82-9.12-9.35-12.54-9.52-3.25-.16-7-.2-10.69-.2a20.53 20.53 0 00-14.86 6.94c-5.11 5.56-19.51 19-19.51 46.28s20 53.68 22.76 57.38 39.3 59.73 95.21 83.76a323.11 323.11 0 0031.78 11.68c13.35 4.22 25.5 3.63 35.1 2.2 10.71-1.59 33-13.42 37.63-26.38s4.64-24.06 3.25-26.37-5.11-3.71-10.69-6.48z" fill-rule="evenodd"/></svg>
+
+                <span>
+                  <span class="contact-card-label">WhatsApp</span>
+                  <span class="contact-card-value">+593 99 894 6990</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="contact-card" href="mailto:cynthiaval18.97@gmail.com">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><rect x="48" y="96" width="416" height="320" rx="40" ry="40" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><path stroke-linecap="round" stroke-linejoin="round" d="M112 160l144 112 144-112" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+
+                <span>
+                  <span class="contact-card-label">Correo</span>
+                  <span class="contact-card-value">cynthiaval18.97@gmail.com</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="contact-card" href="tel:+593998946990">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M451 374c-15.88-16-54.34-39.35-73-48.76-24.3-12.24-26.3-13.24-45.4.95-12.74 9.47-21.21 17.93-36.12 14.75s-47.31-21.11-75.68-49.39-47.34-61.62-50.53-76.48 5.41-23.23 14.79-36c13.22-18 12.22-21 .92-45.3-8.81-18.9-32.84-57-48.9-72.8C119.9 44 119.9 47 108.83 51.6A160.15 160.15 0 0083 65.37C67 76 58.12 84.83 51.91 98.1s-9 44.38 23.07 102.64 54.57 88.05 101.14 134.49S258.5 406.64 310.85 436c64.76 36.27 89.6 29.2 102.91 23s22.18-15 32.83-31a159.09 159.09 0 0013.8-25.8C465 391.17 468 391.17 451 374z" stroke-miterlimit="10" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+
+                <span>
+                  <span class="contact-card-label">Teléfono</span>
+                  <span class="contact-card-value">+593 99 894 6990</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <div class="contact-card">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M256 48c-79.5 0-144 61.39-144 137 0 87 96 224.87 131.25 272.49a15.77 15.77 0 0025.5 0C304 409.89 400 272.07 400 185c0-75.61-64.5-137-144-137z" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/><circle cx="256" cy="192" r="48" stroke-linecap="round" stroke-linejoin="round" class="ionicon-fill-none ionicon-stroke-width"/></svg>
+
+                <span>
+                  <span class="contact-card-label">Ubicación</span>
+                  <span class="contact-card-value">Loja, Ecuador</span>
+                </span>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!-- Project image viewer -->
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-backdrop" data-project-close></div>
+    <canvas id="projectModalGlow" class="project-modal-glow" aria-hidden="true"></canvas>
+
+    <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Vista ampliada del proyecto">
+      <button class="project-modal-close" type="button" data-project-close aria-label="Cerrar vista">&times;</button>
+
+      <div class="project-modal-frame">
+        <img id="projectModalImage" src="" alt="">
+      </div>
+
+      <div class="project-modal-caption">
+        <h3 id="projectModalTitle"></h3>
+        <p id="projectModalCategory"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/js/project-modal.js"></script>
+  <script src="./assets/js/glow.js"></script>
+  <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>

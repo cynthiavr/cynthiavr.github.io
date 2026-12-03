@@ -1,0 +1,4 @@
+# Local agent tooling (not part of the website)
+.agents/
+.taste-skill/
+skills-lock.json
