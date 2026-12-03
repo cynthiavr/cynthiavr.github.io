@@ -1,7 +1,7 @@
 'use strict';
 
-// Ambient glow particles behind the portfolio cards and inside the project viewer.
-// Nord Frost/Aurora colours, slow drift and a soft twinkle.
+// Falling star-snow behind the portfolio cards and inside the project viewer.
+// Nord Frost/Aurora colours, a gentle sway and a soft twinkle.
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -17,11 +17,11 @@ const createGlowField = (canvas, options = {}) => {
   if (!canvas) return null;
 
   const ctx = canvas.getContext('2d');
-  const density = options.density || 28000;
-  const maxParticles = options.maxParticles || 85;
-  const minParticles = options.minParticles || 30;
+  const density = options.density || 10500;
+  const maxParticles = options.maxParticles || 170;
+  const minParticles = options.minParticles || 70;
   const alphaBoost = options.alphaBoost || 1;
-  const blur = options.blur || 18;
+  const blur = options.blur || 20;
 
   let width = 0;
   let height = 0;
@@ -32,35 +32,57 @@ const createGlowField = (canvas, options = {}) => {
   const createParticle = () => ({
     x: Math.random() * width,
     y: Math.random() * height,
-    radius: Math.random() * 1.8 + 0.8,
-    vx: (Math.random() - 0.5) * 0.10,
-    vy: (Math.random() - 0.5) * 0.10,
-    alpha: (Math.random() * 0.45 + 0.15) * alphaBoost,
+    radius: Math.random() * 1.6 + 1.2,
+    vx: (Math.random() - 0.5) * 0.18,
+    vy: Math.random() * 0.55 + 0.28,
+    sway: Math.random() * 0.6 + 0.3,
+    alpha: (Math.random() * 0.45 + 0.35) * alphaBoost,
     color: glowColors[Math.floor(Math.random() * glowColors.length)],
-    phase: Math.random() * Math.PI * 2
+    phase: Math.random() * Math.PI * 2,
+    rotation: Math.random() * Math.PI,
+    spin: (Math.random() - 0.5) * 0.01
   });
 
   const particleCount = () =>
     Math.max(minParticles, Math.min(maxParticles, Math.round((width * height) / density)));
 
-  const drawParticle = (particle, time) => {
-    const twinkle = 0.72 + Math.sin(time * 0.0008 + particle.phase) * 0.28;
+  const drawStar = (particle, time) => {
+    const twinkle = 0.75 + Math.sin(time * 0.001 + particle.phase) * 0.25;
     const alpha = (particle.alpha * twinkle).toFixed(3);
+    const outer = particle.radius * 2.35;
+
+    ctx.save();
+    ctx.translate(particle.x, particle.y);
+    ctx.rotate(particle.rotation);
 
     ctx.beginPath();
+    ctx.moveTo(0, -outer);
+    ctx.quadraticCurveTo(0, 0, outer, 0);
+    ctx.quadraticCurveTo(0, 0, 0, outer);
+    ctx.quadraticCurveTo(0, 0, -outer, 0);
+    ctx.quadraticCurveTo(0, 0, 0, -outer);
+    ctx.closePath();
+
     ctx.fillStyle = `rgba(${particle.color}, ${alpha})`;
     ctx.shadowBlur = blur;
-    ctx.shadowColor = `rgba(${particle.color}, 0.55)`;
-    ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+    ctx.shadowColor = `rgba(${particle.color}, 0.68)`;
     ctx.fill();
+
+    // small bright core
+    ctx.beginPath();
+    ctx.arc(0, 0, particle.radius * 0.4, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(236, 239, 244, ${(Number(alpha) * 0.55).toFixed(3)})`;
+    ctx.fill();
+
     ctx.shadowBlur = 0;
+    ctx.restore();
   };
 
   const draw = (time) => {
     ctx.clearRect(0, 0, width, height);
 
     for (const particle of particles) {
-      drawParticle(particle, time);
+      drawStar(particle, time);
     }
   };
 
@@ -70,15 +92,19 @@ const createGlowField = (canvas, options = {}) => {
     ctx.clearRect(0, 0, width, height);
 
     for (const particle of particles) {
-      particle.x += particle.vx;
+      particle.x += particle.vx + Math.sin(time * 0.001 + particle.phase) * 0.08 * particle.sway;
       particle.y += particle.vy;
+      particle.rotation += particle.spin;
 
-      if (particle.x < -20) particle.x = width + 20;
-      if (particle.x > width + 20) particle.x = -20;
-      if (particle.y < -20) particle.y = height + 20;
-      if (particle.y > height + 20) particle.y = -20;
+      if (particle.y > height + 24) {
+        particle.y = -24;
+        particle.x = Math.random() * width;
+      }
 
-      drawParticle(particle, time);
+      if (particle.x < -24) particle.x = width + 24;
+      if (particle.x > width + 24) particle.x = -24;
+
+      drawStar(particle, time);
     }
 
     animationId = requestAnimationFrame(animate);
@@ -141,11 +167,11 @@ if (mainGlow) {
 }
 
 const modalGlow = createGlowField(document.getElementById('projectModalGlow'), {
-  density: 22000,
-  maxParticles: 70,
-  minParticles: 26,
-  alphaBoost: 1.15,
-  blur: 22
+  density: 10000,
+  maxParticles: 130,
+  minParticles: 50,
+  alphaBoost: 1.2,
+  blur: 24
 });
 
 if (modalGlow) {
