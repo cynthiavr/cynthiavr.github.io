@@ -13,8 +13,8 @@ Portafolio personal construido con HTML, CSS y JavaScript a partir de la plantil
 La paleta de colores sigue [Nord](https://www.nordtheme.com/) (Polar Night, Snow Storm,
 Frost y Aurora). La interfaz tiene un tratamiento tipo terminal con círculos, acentos
 de color Nord y bordes inspirados en las ventanas de COSMIC Desktop. La tipografía es
-**Odin Rounded** (Frank Hemmekam, free for personal & commercial use), servida
-localmente en WOFF2. Los iconos son SVG en línea y los logos de herramientas están en
+**Chillax** (Indian Type Foundry / Fontshare, free for personal & commercial use),
+servida localmente en WOFF2. Los iconos son SVG en línea y los logos de herramientas están en
 `assets/images/logos/`, así que el sitio no depende de un CDN. El fondo tiene un efecto
 de partículas y brillos suaves en `assets/js/glow.js`.
 
@@ -29,8 +29,10 @@ de partículas y brillos suaves en `assets/js/glow.js`.
 │   ├── js/script.js
 │   ├── js/glow.js
 │   ├── fonts/
-│   │   ├── OdinRounded-Regular.woff2
-│   │   ├── OdinRounded-Bold.woff2
+│   │   ├── Chillax-Light.woff2
+│   │   ├── Chillax-Medium.woff2
+│   │   ├── Chillax-Semibold.woff2
+│   │   ├── Chillax-Bold.woff2
 │   │   ├── NerdwandMono-*.woff2
 │   │   └── LICENSE-NerdwandMono.txt
 │   ├── images/
@@ -55,9 +57,9 @@ necesitan servirse por HTTP.
 
 - **Textos y secciones:** `index.html`.
 - **Colores:** variables al inicio de `assets/css/style.css` (bloque `:root`).
-- **Tipografía:** Odin Rounded se declara en `assets/css/theme.css` con Regular/Bold.
-  `theme.css` también contiene los tamaños +2 px, los círculos de color, el tratamiento
-  tipo terminal y los bordes COSMIC.
+- **Tipografía:** Chillax se declara en `assets/css/theme.css` con Light, Medium,
+  Semibold y Bold. `theme.css` también contiene la escala de tamaños, los círculos de
+  color, el tratamiento tipo terminal y los bordes COSMIC.
 - **Foto:** reemplaza `assets/images/avatar-cynthia.jpg` manteniendo el mismo nombre.
 - **Proyectos:** cambia las imágenes en `assets/images/projects/` y edita las tarjetas
   dentro de `<ul class="project-list">`.
@@ -70,8 +72,8 @@ Sigue la guía paso a paso en [GUIA-GITHUB-PAGES.md](./GUIA-GITHUB-PAGES.md).
 
 Plantilla original: [codewithsadee/vcard-personal-portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) · MIT.
 
-Tipografía: Odin Rounded, Copyright (c) 2013 Frank Hemmekam, free for personal and
-commercial use.
+Tipografía: Chillax, Copyright 2019-2021 Indian Type Foundry, free for personal and
+commercial use (https://fontshare.com/terms).
 
 Nerdwand Mono, Copyright (c) 2026 Tanguy VIVIER, SIL Open Font License 1.1.
 La licencia completa está en `assets/fonts/LICENSE-NerdwandMono.txt`.
