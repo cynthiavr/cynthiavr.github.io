@@ -6,7 +6,7 @@ Portafolio personal construido con HTML, CSS y JavaScript a partir de la plantil
 ## Contenido
 
 - **Sobre mí:** perfil profesional, servicios y herramientas.
-- **Currículum:** formación, experiencia y habilidades.
+- **Currículum:** formación y experiencia.
 - **Portafolio:** proyectos de Power Platform, SharePoint y web.
 - **Contacto:** WhatsApp, correo, teléfono y ubicación. El CV se comparte directamente con las empresas interesadas.
 
