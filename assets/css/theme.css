@@ -546,3 +546,73 @@ article {
     0 0 22px rgba(180, 142, 173, 0.22),
     0 10px 24px rgba(0, 0, 0, 0.4);
 }
+
+/* ------------------------------------------------------------------
+   Language switch
+------------------------------------------------------------------ */
+
+.navbar-item.lang-item {
+  display: flex;
+  align-items: center;
+  padding: 0 2px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid rgba(180, 142, 173, 0.38);
+  border-radius: 6px;
+  background: rgba(36, 41, 51, 0.65);
+}
+
+.lang-option {
+  font-size: var(--fs-8);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  padding: 5px 7px;
+  border-radius: 4px;
+  color: var(--light-gray);
+  transition: color var(--transition-1), background var(--transition-1);
+}
+
+.lang-option.active {
+  color: #242933;
+  background: var(--nord-pink);
+  font-weight: 700;
+}
+
+a.lang-option:hover,
+a.lang-option:focus {
+  color: var(--nord-pink);
+}
+
+a.lang-option.active:hover,
+a.lang-option.active:focus {
+  color: #242933;
+}
+
+/* keep the navbar compact now that it includes the language switch */
+@media (min-width: 1250px) {
+  .navbar { padding: 0 14px; }
+  .navbar-list { gap: 18px; }
+}
+
+@media (max-width: 579px) {
+  .navbar-list { padding: 0 6px; }
+  .navbar-link { padding: 18px 5px; }
+  .navbar-item.lang-item { padding: 0 1px; }
+  .lang-switch { padding: 1px; }
+  .lang-option { padding: 4px 5px; }
+}
+
+@media (max-width: 360px) {
+  .navbar-link { --fs-8: 11px; padding: 16px 4px; }
+  .lang-option { padding: 4px; font-size: 11px; }
+  /* on very narrow screens show only the language you can switch to */
+  .lang-option.active { display: none; }
+  /* drop the little dots to keep all items on one row */
+  .navbar-link::before { display: none; }
+}

@@ -9,6 +9,7 @@ Portafolio personal construido con HTML, CSS y JavaScript a partir de la plantil
 - **Currículum:** formación y experiencia.
 - **Portafolio:** proyectos de Power Platform, SharePoint y web.
 - **Contacto:** WhatsApp, correo, teléfono y ubicación. El CV se comparte directamente con las empresas interesadas.
+- **Idiomas del sitio:** español en la raíz (`/`) e inglés en `/en/`, con un selector ES/EN en la barra de navegación.
 
 La paleta de colores sigue [Nord](https://www.nordtheme.com/) (Polar Night, Snow Storm,
 Frost y Aurora). La interfaz tiene un tratamiento tipo terminal con círculos, acentos
