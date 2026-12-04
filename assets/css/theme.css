@@ -617,11 +617,18 @@ a.lang-option.active:focus {
   .navbar-link::before { display: none; }
 }
 
-/* Liquid-glass social icons */
+/* Liquid-glass icons */
 .social-icon {
   width: 20px;
   height: 20px;
   display: block;
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
 }
+
+.lg-icon { display: block; }
+.icon-box .lg-icon { width: 20px; height: 20px; }
+.service-icon-box .lg-icon { width: 40px; height: 40px; margin: auto; }
+.project-item-icon-box { z-index: 2; }
+.project-item-icon-box .lg-icon { width: 20px; height: 20px; }
+.contact-card .lg-icon { flex-shrink: 0; width: 24px; height: 24px; }
 
