@@ -397,9 +397,9 @@ a.contact-card:focus {
   letter-spacing: -0.4px;
 }
 
-/* "Sobre mí" reads too light in Light 300 */
+/* "Sobre mí" description: regular weight */
 .about-text {
-  font-weight: 600;
+  font-weight: 400;
 }
 
 /* Sidebar details: a touch more weight so they do not look faint */
@@ -615,4 +615,12 @@ a.lang-option.active:focus {
   .lang-option.active { display: none; }
   /* drop the little dots to keep all items on one row */
   .navbar-link::before { display: none; }
+}
+
+/* Liquid-glass social icons (local test) */
+.social-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
 }
